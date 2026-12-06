@@ -1,0 +1,4 @@
+websockets==17.4
+numpy==2.5.4
+# only needed for live trading (--live / --live-check)
+py_clob_client_v2==1.2.1
